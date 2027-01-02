@@ -9,14 +9,14 @@ CREATE TABLE productos
     CONSTRAINT pk_productos PRIMARY KEY (id)
 );
 
-INSERT INTO productos (id, nombre, descripcion, marca, precio, stock) VALUES
-(1, 'Laptop Pro 16', 'Portátil con procesador i7, 16GB RAM y 512GB SSD', 'Dell', 1299.99, 15),
-(2, 'Monitor UltraWide 29"', 'Pantalla IPS Full HD 2560x1080 con soporte HDMI y DisplayPort', 'LG', 249.50, 22),
-(3, 'Teclado Mecánico RGB', 'Teclado compacto con switches rojos y retroiluminación personalizable', 'Keychron', 89.90, 40),
-(4, 'Mouse Inalámbrico Ergónomico', 'Mouse óptico de alta precisión con conectividad Bluetooth y USB-C', 'Logitech', 99.00, 35),
-(5, 'Auriculares con Cancelación de Ruido', 'Audífonos inalámbricos over-ear con 30 horas de batería', 'Sony', 299.99, 18),
-(6, 'Disco SSD NVMe 1TB', 'Unidad de estado sólido PCIe 4.0 con lectura de hasta 7000 MB/s', 'Samsung', 119.50, 50),
-(7, 'Cámara Web 4K', 'Webcam con enfoque automático, micrófono dual y tapa de privacidad', 'Razer', 149.00, 12),
-(8, 'Hub USB-C 7 en 1', 'Adaptador multipuerto con HDMI 4K, 3 USB 3.0, lector SD y carga PD', 'Anker', 45.99, 60),
-(9, 'Silla Ergonómica de Oficina', 'Silla de malla transpirable con soporte lumbar ajustable', 'Sihoo', 219.00, 10),
-(10, 'Micrófono USB Condensador', 'Micrófono cardioide ideal para streaming, podcasts y videollamadas', 'HyperX', 129.99, 25);
+INSERT INTO productos (nombre, descripcion, marca, precio, stock) VALUES
+('Laptop Pro 16', 'Portátil con procesador i7, 16GB RAM y 512GB SSD', 'Dell', 1299.99, 15),
+('Monitor UltraWide 29"', 'Pantalla IPS Full HD 2560x1080 con soporte HDMI y DisplayPort', 'LG', 249.50, 22),
+('Teclado Mecánico RGB', 'Teclado compacto con switches rojos y retroiluminación personalizable', 'Keychron', 89.90, 40),
+('Mouse Inalámbrico Ergónomico', 'Mouse óptico de alta precisión con conectividad Bluetooth y USB-C', 'Logitech', 99.00, 35),
+('Auriculares con Cancelación de Ruido', 'Audífonos inalámbricos over-ear con 30 horas de batería', 'Sony', 299.99, 18),
+('Disco SSD NVMe 1TB', 'Unidad de estado sólido PCIe 4.0 con lectura de hasta 7000 MB/s', 'Samsung', 119.50, 50),
+('Cámara Web 4K', 'Webcam con enfoque automático, micrófono dual y tapa de privacidad', 'Razer', 149.00, 12),
+('Hub USB-C 7 en 1', 'Adaptador multipuerto con HDMI 4K, 3 USB 3.0, lector SD y carga PD', 'Anker', 45.99, 60),
+('Silla Ergonómica de Oficina', 'Silla de malla transpirable con soporte lumbar ajustable', 'Sihoo', 219.00, 10),
+('Micrófono USB Condensador', 'Micrófono cardioide ideal para streaming, podcasts y videollamadas', 'HyperX', 129.99, 25);
